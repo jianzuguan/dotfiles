@@ -174,6 +174,10 @@ fi
 
 # uv
 [ -f "$HOME/.local/bin/env" ] && . "$HOME/.local/bin/env"
+
+# custom script for claude
+[ -f "$HOME/.claude/bin" ] && . "$HOME/.claude/bin"
+
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
 fpath=(/Users/z/.docker/completions $fpath)
 autoload -Uz compinit
