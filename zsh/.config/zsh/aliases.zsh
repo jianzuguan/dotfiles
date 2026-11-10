@@ -96,3 +96,5 @@ dcpu() {
 dcpd() {
   docker compose --profile $1 down "${@:2}"
 }
+
+alias claude-fork='claude --fork-session --resume '
