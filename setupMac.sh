@@ -67,6 +67,7 @@ git checkout main
 
 echo "---running stow---"
 stow lsd
+stow ghostty
 stow git
 stow herdr
 stow npm
