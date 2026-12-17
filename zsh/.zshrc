@@ -153,7 +153,7 @@ fi
 # eval "$(fnm env --use-on-cd --shell zsh)"
 if [ -d "$HOME/.local/share/fnm" ]; then
   export PATH="$HOME/.local/share/fnm:$PATH"
-  # eval "$(fnm env --use-on-cd --version-file-strategy=recursive --corepack-enabled --resolve-engines --shell zsh)"
+  eval "$(fnm env --use-on-cd --log-level=error --version-file-strategy=recursive --corepack-enabled --resolve-engines --shell zsh)"
 fi
 # [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
 # [ -s "$NVM_DIR/zsh_completion" ] && \. "$NVM_DIR/zsh_completion"  # This loads nvm zsh_completion
